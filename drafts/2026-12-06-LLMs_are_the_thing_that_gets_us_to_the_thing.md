@@ -5,7 +5,7 @@ image: assets/post_assets/2026-10-11-AI_firms_asymmetrical_warfare/XXX.png
 ---
 
 <p style="text-indent: 30px;">
-  <span style="color: #75b938ff; background: #E0E2DC; padding: 2px 6px;"><i>"Computers aren't the thing. They're the thing that gets us to the thing"</i> - Joe MacMillan, Halt and Catch Fire; Season 1 Episode 1
+  <span style="color: #75b938ff; background: #E0E2DC; padding: 2px 6px;"><i>"Computers aren't the thing. They're the thing that gets us to the thing"</i> - Joe MacMillan, Halt and Catch Fire; Season 1 Episode 1</span>
 </p>
 
 
