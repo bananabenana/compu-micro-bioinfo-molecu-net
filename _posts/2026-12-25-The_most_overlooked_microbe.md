@@ -1,0 +1,70 @@
+---
+layout: post
+title: Tuberculosis is once again the most overlooked microbe
+image: assets/post_assets/2026-12-25-The_most_overlooked_microbe/AFM_M_tuberculosis.png
+---
+
+<p style="text-indent: 0px; border: 2px solid #75b938ff; background: #E0E2DC; padding: 10px 14px; border-radius: 6px;">
+  <i>"We cannot address TB only with vaccines and medications. We cannot address it only with comprehensive STP programs. We must also address the root cause of tuberculosis, which is injustice. In a world where everyone can eat, and access healthcare, and be treated humanely, tuberculosis has no chance. Ultimately, we are the cause. We must also be the cure"</i> - John Green, Everything Is Tuberculosis
+</p>
+
+## The Most Overlooked Microbe – and Why It Matters
+The most overlooked microbe is <i>Mycobacterium tuberculosis</i>, the causative agent of tuberculosis and nothing even remotely comes close. Its spread and proliferation benefits from a complex financial-scientific-political nexus which is not obviously apparent. For a diagnosable, preventable and treatable disease to still cause ~1.2 million deaths a year and show no meaningful signs of decline while under the watchful eye of the World Health Organisation (WHO) [1] is chilling. It’s rare that a well-understood, almost entirely treatable bacterial pathogen causes this much suffering, but with a prevention/diagnosis/treatment budget gap of ~$16 million a year, there is no more a frequent spinner of the geographic roulette wheel than <i>M. tuberculosis</i>. This isn’t by chance and is a remnant scar left by European colonisation. The migration history of <i>M. tuberculosis</i> has been reconstructed using genome data, revealing that the global spread of today’s prevalent lineages were driven by European colonisation from the 1600 to 1900s [2]. Since then, tuberculosis has snowballed into regionally endemic problems which face increasing localised rates of resistance to rifampicin, the key antibiotic treatment. For those born in these high incidence regions (South East Asia, Western Pacific, Africa), a number of factors contribute to the development and spread of the disease, such as poverty, food insecurity [3], crowded living/working conditions with poor air quality and ventilation. Critically, a lack of access to high quality health care prevents timely diagnosis and treatment, furthering spread. Finally, <i>M. tuberculosis</i> has flourished under continued modern, economic exploitation by wealthy corporations who monopolistically price diagnostics above what economically disadvantaged and historically-exploited regions can reasonably pay. A story as old as time, where privately held companies who benefited from hundreds of millions of taxpayer dollars to develop these technologies [4] have been allowed to privatise and price-hike the gains. The overreliance on billionaire philanthropic support to subsidise the global public health response [5,6] plays an embarrassingly key role in the detection and treatment of the disease. Otherwise it’s just a small slice of the foreign aid pie, which is in historic decline [7]. Australia itself contributes a meagre 0.18% of Gross National Income (ranked 25th out of 32 nations).
+
+<i>M. tuberculosis</i> is a symptom of extreme economic, scientific and political neglect by institutions, industries and nation states. When you think about tuberculosis in these terms, it makes sense that it has become one of the largest human-exacerbated problems outside of climate change and the ongoing Holocene mass extinction. Resolving tuberculosis means addressing global inequality, making economic reparations for colonisation through foreign aid and addressing the failure of capitalism to directly solve a highly solvable problem.
+
+One could think of tuberculosis as a ‘solved’ scientific problem: <i>“Koch’s postulates has been demonstrated, and it’s treatable, right? And besides, who wants to work on a PC3 organism that takes up to four weeks to grow</i> [8]? <i>I can’t publish 20 articles a year on like this. How many groups do I even know actually work on M. tuberculosis? It’s not just me”.</i>
+There is something fascinating about the way <i>M. tuberculosis</i> also fits between the cracks of the modern scientific incentive structure.
+
+Even when you dig a little deeper, the science is not quite as solved as you’d think. Sure, there is a 100-year old vaccine [9] with 45% efficacy [10] and an overly-expensive [11] WHO-recommended molecular diagnostic with 67–98% sensitivity [12]. Unfortunately, when deployed, these tests result in both false-positives (2.05 million people) and false-negatives (1 million people) in just 2023 alone [13]. False-positive diagnoses cause health and financial pressures, as this delays treatment for their actual condition that was misinterpreted as tuberculosis. False-negatives delay appropriate antibiotic therapy and also enable additional spread of <i>M. tuberculosis</i> between people.
+
+These represent real scientific challenges that need to be overcome, as it is unlikely that the ruling corporate or political classes are creative or incentivised enough to come up with effective policy solutions. Instead, there are next generation vaccines which are showing promise [14] with 6 in phase 3 trials [1]. Modern molecular diagnostics using Loop-Mediated Isothermal Amplification are not only cheaper [15], but faster and report equivalent accuracy to current standard diagnostics [16]. People are working on modern combination antibiotic regimens [17], monoclonal antibodies [18] and bacteriophage therapy [19]. But all of this must be translatable to low-income settings. The WHO is clear on this: <i>“Progress to date has been constrained by the overall level of investment”</i> and <i>“Reductions in the price of rapid tests would facilitate such expansion”</i> [1].
+Fortunately, science excels under constraints.
+
+<figure class="centered-figure">
+  <img src="{{ '/assets/post_assets/2026-12-25-The_most_overlooked_microbe/AFM_M_tuberculosis.png' | relative_url }}"
+    alt="Atomic Force Microscopy image of Mycobacterium. tuberculosis. Image shows two brown, contoured cells with a wrinkled cellular surface along a flat plane"
+    style="height:400px; width:auto;">
+  <figcaption>
+    <em>Atomic Force Microscopy image of <i>Mycobacterium. tuberculosis</i>. Figure screenshotted directly from Figure 3 (Zhavnerko et al. 2017) [20]. It's such a stunning image that captures the complexity of cell surface topology that other techniques often miss</em>
+  </figcaption>
+</figure>
+
+## Motivation
+I entered a 750-word essay competition with the topic: <i>'The Most Overlooked Microbe – and Why It Matters'</i>. Unfortunately I lost out to another essay [21]. However I was proud of my distillation of the scientific and political landscape and wanted to publish it anyway. While this piece was originally written and submitted on the 22/09/2026, I've thought about it almost every day since then. What pushed me over the line was the recent analysis identifying <i>Mycobacterium tuberculosis</i> as the #2 pathogen in terms of human mortality [22]. Horrifying to see that there has been a recent plateau in the decline of human mortality, which has appeared to kick back up in particular regions as well.
+
+<figure class="centered-figure">
+  <img src="{{ '/assets/post_assets/2026-12-24-2027_Predictions/TB_supp_graphs.png' | relative_url }}"
+    alt="Line graphs showing numbers of deaths across the world due to Mycobacterium tuberculosis. In general, the line is trending down from 1990 to 2020s, but a noticable plateau in the 2020's onward."
+    style="height:400px; width:auto;">
+  <figcaption>
+    <em>I don't like how that line isn't continuing to decay to zero after ~2020. Source: Screenshotted from pg 306 of Supplementary appendix 1 [22]</em>
+  </figcaption>
+</figure>
+
+While this is mostly a societal and policy failure that John Green has written extensively about, I wanted to speak directly to scientists and microbiologists: more can be done from a scientific perspective. There are lots of small, obvious gains we can make in this pathogen when applying modern sensibilities and techniques.
+
+
+## References
+1.	WHO. Global Tuberculosis Report 2025 [Internet]. [cited 2026 Sep 21]. Available from: https://www.who.int/teams/global-programme-on-tuberculosis-and-lung-health/tb-reports/global-tuberculosis-report-2025
+2.	Brynildsrud OB, Pepperell CS, Suffys P, Grandjean L, Monteserin J, Debech N, et al. Global expansion of Mycobacterium tuberculosis lineage 4 shaped by colonial migration and local adaptation. Science Advances. 2018 Oct 17;4(10):eaat5869. doi:10.1126/sciadv.aat5869
+3.	Lönnroth K, Jaramillo E, Williams BG, Dye C, Raviglione M. Drivers of tuberculosis epidemics: The role of risk factors and social determinants. Social Science & Medicine. 2009 Jun 1;68(12):2240–6. doi:10.1016/j.socscimed.2009.03.041
+4.	Gotham D, McKenna L, Deborggraeve S, Madoori S, Branigan D. Public investments in the development of GeneXpert molecular diagnostic technology. PLoS One. 2021 Aug 31;16(8):e0256883. doi:10.1371/journal.pone.0256883 PubMed PMID: 34464413; PubMed Central PMCID: PMC8407584.
+5.	Gates Foundation Invests in Cutting-Edge Research to Diagnose Tuberculosis in Developing Countries [Internet]. 2012 [cited 2026 Sep 21]. Available from: https://www.gatesfoundation.org/ideas/media-center/press-releases/2012/02/gates-foundation-invests-in-cuttingedge-research-to-diagnose-tuberculosis-in-developing-countries
+6.	Public-Private Partnership Announces Immediate 40 Percent Cost Reduction for Rapid TB Test [Internet]. 2012 [cited 2026 Sep 21]. Available from: https://www.gatesfoundation.org/ideas/media-center/press-releases/2012/08/publicprivate-partnership-announces-immediate-40-percent-cost-reduction-for-rapid-tb-test
+7.	A historic decline in foreign aid: Preliminary 2025 ODA data [Internet]. 2026 [cited 2026 Sep 21]. Available from: https://www.oecd.org/en/data/insights/data-explainers/2026/04/a-historic-decline-in-foreign-aid-preliminary-2025-oda-data.html
+8.	Ogwang S, Mubiri P, Bark CM, Joloba ML, Boom WH, Johnson JL. Incubation time of Mycobacterium tuberculosis complex sputum cultures in BACTEC MGIT 960: Four weeks of negative culture is enough for physicians to consider alternative diagnoses. Diagn Microbiol Infect Dis. 2015 Oct;83(2):162–4. doi:10.1016/j.diagmicrobio.2015.07.002 PubMed PMID: 26239846; PubMed Central PMCID: PMC4573350.
+9.	LUCA S, MIHAESCU T. History of BCG Vaccine. Maedica (Bucur). 2013 Mar;8(1):53–8. PubMed PMID: 24023600; PubMed Central PMCID: PMC3749764.
+10.	Schmidt AC, Fairlie L, Hellström E, Kany ALK, Middelkoop K, Naidoo K, et al. BCG Revaccination for the Prevention of Mycobacterium tuberculosis Infection. New England Journal of Medicine. 2025 May 7;392(18):1789–800. doi:10.1056/NEJMoa2412381
+11.	MSF: TB test price reduction is a step in the right direction | Doctors Without Borders - USA [Internet]. [cited 2026 Sep 21]. Available from: https://www.doctorswithoutborders.org/latest/msf-tb-test-price-reduction-step-right-direction
+12.	Hornea DJ, Kohlia M, Zifodya JS, Schiller I, Dendukuri N, Tollefson D, et al. Xpert MTB/RIF and Xpert MTB/RIF Ultra for pulmonary tuberculosis and rifampicin resistance in adults - Horne, DJ - 2019 | Cochrane Library [Internet]. [cited 2026 Sep 21]. Available from: https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD009593.pub4/full
+13.	van Lieshout Titan A, Dodd PJ, Cohen T, Menzies NA. Estimating the number of incorrect tuberculosis diagnoses in low- and middle-income countries. Nat Med. 2026 Feb;32(2):545–52. doi:10.1038/s41591-025-04097-5
+14.	Vidal SJ, Lasrado N, Tostanoski LH, Chaudhari J, Mbiwan ER, Neka GD, et al. Mining the CD4 antigen repertoire for next-generation tuberculosis vaccines. Cell. 2025 Nov 26;188(24):6791-6803.e13. doi:10.1016/j.cell.2025.08.027 PubMed PMID: 40957415.
+15.	The use of loop-mediated isothermal amplification (TB-LAMP) for the diagnosis of pulmonary tuberculosis: policy guidance [Internet]. [cited 2026 Sep 21]. Available from: https://www.who.int/publications/i/item/9789241511186
+16.	Yadav R, Daroch P, Gupta P, Vaidya P, Mathew JL, Singh M, et al. Evaluation of TB-LAMP assay for detection of Mycobacterium tuberculosis in children. Infectious Diseases. 2021 Dec 2;53(12):942–6. doi:10.1080/23744235.2021.1963467 PubMed PMID: 34403308.
+17.	Minja LT, Feltz I van der, Manyama C, Mpagama S, Mhimbira F, Noreña I, et al. Delpazolid in combination with bedaquiline, delamanid, and moxifloxacin for pulmonary tuberculosis (PanACEA-DECODE-01): a prospective, randomised, open-label, phase 2b, dose-finding trial. The Lancet Infectious Diseases. 2025 Nov 1;25(11):1219–29. doi:10.1016/S1473-3099(25)00289-0 PubMed PMID: 40645198.
+18.	Watson A, Li H, Ma B, Weiss R, Bendayan D, Abramovitz L, et al. Human antibodies targeting a Mycobacterium transporter protein mediate protection against tuberculosis. Nat Commun. 2021 Jan 27;12(1):602. doi:10.1038/s41467-021-20930-0 PubMed PMID: 33504803; PubMed Central PMCID: PMC7840946.
+19.	Yang F, Labani-Motlagh A, Bohorquez JA, Moreira JD, Ansari D, Patel S, et al. Bacteriophage therapy for the treatment of Mycobacterium tuberculosis infections in humanized mice. Commun Biol. 2024 Mar 9;7(1):294. doi:10.1038/s42003-024-06006-x PubMed PMID: 38461214; PubMed Central PMCID: PMC10924958.
+20. Zhavnerko, G., Farnia, P., & Poleschuk, N. (2017). Brief Reports on the use of Atomic Force Microscopy in Visualization of Mycobacterium tuberculosis. Biomedical and Biotechnology Research Journal, 1(1), 9–13. https://doi.org/10.4103/bbrj.bbrj_21_17
+21. Gilmore G. (2026) International Microorganism Day 2026 Essay Competition winner. Microbiology Australia 47, 391–392. https://doi.org/10.1071/MA26088
+22. Swetschinski L, Mestrovic T, Han C et al. Global mortality associated with 101 pathogens, 1990–2023: a systematic analysis for the Global Burden of Disease Study 2023. The Lancet Infectious Diseases, 2026; 0. https://doi.org/10.1016/S1473-3099(26)00583-9
